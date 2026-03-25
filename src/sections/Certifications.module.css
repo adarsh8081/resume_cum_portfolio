@@ -1,0 +1,66 @@
+/* ════════════════════════════════════════════
+   CERTIFICATIONS — Card Grid
+   ════════════════════════════════════════════ */
+
+.certs {
+  background: var(--sand);
+}
+
+.inner {
+  max-width: 1400px; margin: 0 auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: var(--off-white);
+  padding: 48px;
+  display: flex; flex-direction: column; gap: 20px;
+  transition: transform 0.4s, background 0.4s;
+  cursor: default;
+}
+.card:hover {
+  background: var(--dark-olive);
+  transform: translateY(-6px);
+}
+.card:hover .name, .card:hover .desc { color: var(--off-white); }
+.card:hover .desc { color: var(--text-muted); }
+.card:hover .from { color: var(--lime); }
+
+.top {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.icon {
+  font-size: 2.4rem; line-height: 1; filter: grayscale(100%); opacity: 0.6;
+  transition: all 0.4s;
+}
+.card:hover .icon { filter: grayscale(0%); opacity: 1; }
+
+.from {
+  font-family: var(--mono); font-size: 0.6rem; letter-spacing: 2px;
+  text-transform: uppercase; color: var(--text-muted); padding: 6px 14px;
+  border: 1px solid rgba(28,34,21,0.15); border-radius: 20px;
+  transition: all 0.4s;
+}
+
+.name {
+  font-family: var(--serif); font-size: 2rem; font-weight: 600;
+  color: var(--dark-olive); line-height: 1.15; transition: color 0.4s;
+}
+
+.desc {
+  font-family: var(--sans); font-size: 1rem; color: var(--text-muted);
+  line-height: 1.6; max-width: 90%; transition: color 0.4s;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .grid { grid-template-columns: 1fr; }
+  .card { padding: 32px; }
+}

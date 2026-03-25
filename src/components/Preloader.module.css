@@ -1,0 +1,108 @@
+.shell {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(10, 13, 11, 0.98), rgba(12, 17, 13, 1));
+}
+
+.backgroundGlow {
+  position: absolute;
+  inset: auto;
+  width: 56vw;
+  height: 56vw;
+  max-width: 48rem;
+  max-height: 48rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(210, 255, 0, 0.14), transparent 62%);
+  filter: blur(20px);
+  transform: translateY(-4rem);
+}
+
+.loadingPanel,
+.readyPanel {
+  position: relative;
+  z-index: 1;
+  width: min(36rem, calc(100% - 2.5rem));
+  padding: clamp(1.8rem, 4vw, 2.6rem);
+  border-radius: 1.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 26px 80px rgba(0, 0, 0, 0.24);
+}
+
+.signal,
+.caption {
+  margin: 0;
+}
+
+.signal {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-lime);
+}
+
+.number {
+  margin-top: 1rem;
+  font-size: clamp(5rem, 16vw, 9rem);
+  line-height: 0.84;
+  letter-spacing: -0.08em;
+}
+
+.track {
+  margin-top: 1.6rem;
+  height: 0.35rem;
+  border-radius: 999px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.fill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform-origin: left center;
+  background: linear-gradient(90deg, rgba(210, 255, 0, 0.24), var(--color-lime));
+}
+
+.caption {
+  margin-top: 1rem;
+  max-width: 28rem;
+  color: var(--color-mist-soft);
+}
+
+.title {
+  margin: 1rem 0 0;
+  font-size: clamp(3.2rem, 8vw, 6rem);
+  line-height: 0.9;
+  letter-spacing: -0.07em;
+  font-weight: 500;
+}
+
+.title span {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.enterButton {
+  margin-top: 2rem;
+}
+
+@media (max-width: 640px) {
+  .loadingPanel,
+  .readyPanel {
+    width: calc(100% - 1.5rem);
+    padding: 1.4rem;
+  }
+
+  .backgroundGlow {
+    width: 24rem;
+    height: 24rem;
+  }
+}

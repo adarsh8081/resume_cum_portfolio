@@ -1,0 +1,188 @@
+.proof {
+  padding-bottom: clamp(4rem, 8vw, 7rem);
+}
+
+.header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(18rem, 28rem);
+  gap: 2rem;
+  align-items: end;
+  margin-bottom: 2rem;
+}
+
+.title {
+  margin: 1rem 0 0;
+  font-size: clamp(2.4rem, 6vw, 5rem);
+  line-height: 0.93;
+  letter-spacing: -0.06em;
+  font-weight: 500;
+}
+
+.copy {
+  margin: 0;
+  color: var(--color-mist-soft);
+}
+
+.headerSide {
+  display: grid;
+  gap: 1rem;
+  align-content: end;
+  justify-items: start;
+}
+
+.partnerRail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-bottom: 1.4rem;
+}
+
+.partnerChip {
+  display: grid;
+  gap: 0.25rem;
+  min-height: 4.3rem;
+  padding: 0.85rem 1rem;
+  border-radius: 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.partnerChip strong {
+  font-size: 1rem;
+}
+
+.partnerChip span,
+.panelTop,
+.row span,
+.certTop small,
+.noteLabel {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.partnerChip span {
+  color: var(--color-mist-soft);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(18rem, 0.85fr);
+  gap: 1rem;
+}
+
+.institutionPanel {
+  padding: 1.4rem;
+  border-radius: 1.6rem;
+}
+
+.panelTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--color-lime);
+  margin-bottom: 1rem;
+}
+
+.institutionList {
+  display: grid;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: start;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.row strong {
+  color: var(--color-lime);
+  font-size: 0.9rem;
+  font-family: var(--font-mono);
+  letter-spacing: 0.16em;
+}
+
+.rowCopy h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.1;
+}
+
+.rowCopy p {
+  margin: 0.35rem 0 0;
+  color: var(--color-mist);
+}
+
+.row span {
+  color: var(--color-mist-soft);
+}
+
+.sideColumn {
+  display: grid;
+  gap: 1rem;
+}
+
+.certCard,
+.noteCard {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.2rem;
+  border-radius: 1.4rem;
+}
+
+.certTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+}
+
+.certTop span {
+  display: grid;
+  place-items: center;
+  width: 2.4rem;
+  aspect-ratio: 1;
+  border-radius: 0.8rem;
+  background: var(--color-lime);
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-weight: 600;
+}
+
+.certTop small,
+.noteLabel {
+  color: var(--color-lime);
+}
+
+.certCard h3,
+.noteCard h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.12;
+}
+
+.certCard p,
+.noteCard p {
+  margin: 0;
+  color: var(--color-mist);
+}
+
+@media (max-width: 1080px) {
+  .header,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .row {
+    grid-template-columns: 2.4rem 1fr;
+  }
+
+  .row span {
+    grid-column: 2;
+  }
+}

@@ -1,0 +1,414 @@
+.page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(255, 188, 117, 0.24), transparent 24rem),
+    radial-gradient(circle at top right, rgba(81, 132, 255, 0.2), transparent 30rem),
+    linear-gradient(180deg, #07111f 0%, #0c1728 52%, #111827 100%);
+  color: #f8fafc;
+}
+
+.shell {
+  width: min(1180px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 3rem 0 4rem;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(300px, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+
+.heroMain,
+.heroAside,
+.metricCard,
+.authCard,
+.infoCard,
+.workspaceShell {
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  background: rgba(15, 23, 42, 0.78);
+  box-shadow: 0 24px 60px rgba(2, 6, 23, 0.28);
+  backdrop-filter: blur(18px);
+}
+
+.heroMain {
+  border-radius: 32px;
+  padding: 2.5rem;
+}
+
+.eyebrow,
+.cardEyebrow,
+.statusLabel,
+.stackLabel,
+.metricLabel {
+  display: inline-flex;
+  align-items: center;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: #fbbf24;
+}
+
+.title {
+  margin: 0.85rem 0 1rem;
+  font-size: clamp(2.2rem, 4vw, 3.9rem);
+  line-height: 0.96;
+}
+
+.subtitle {
+  max-width: 48rem;
+  margin: 0;
+  color: rgba(226, 232, 240, 0.84);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.heroAside {
+  border-radius: 28px;
+  padding: 1.2rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.statusCard,
+.stackCard {
+  border-radius: 22px;
+  padding: 1.15rem;
+  background: rgba(8, 15, 28, 0.82);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.statusValue {
+  display: block;
+  margin-top: 0.6rem;
+  font-size: 1.55rem;
+}
+
+.statusMeta {
+  display: block;
+  margin-top: 0.35rem;
+  color: rgba(191, 219, 254, 0.82);
+  font-size: 0.92rem;
+}
+
+.stackPills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.9rem;
+}
+
+.stackPills span {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.5rem 0.8rem;
+  background: rgba(37, 99, 235, 0.16);
+  border: 1px solid rgba(96, 165, 250, 0.28);
+  color: #dbeafe;
+  font-size: 0.88rem;
+}
+
+.overviewGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.metricCard {
+  border-radius: 24px;
+  padding: 1.4rem;
+}
+
+.metricValue {
+  display: block;
+  margin: 0.85rem 0 0.45rem;
+  font-size: 1.7rem;
+}
+
+.metricCopy {
+  margin: 0;
+  color: rgba(226, 232, 240, 0.8);
+  line-height: 1.65;
+}
+
+.authLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.authCard,
+.infoCard,
+.workspaceShell {
+  border-radius: 28px;
+  padding: 1.5rem;
+}
+
+.cardHeader {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.cardTitle,
+.workspaceTitle {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.cardCopy,
+.workspaceCopy,
+.highlightItem p,
+.checklist li,
+.lockedState p,
+.sessionText {
+  color: rgba(226, 232, 240, 0.82);
+  line-height: 1.65;
+}
+
+.errorBanner,
+.noticeBanner {
+  margin: 1rem 0 0;
+  border-radius: 18px;
+  padding: 0.9rem 1rem;
+  font-size: 0.95rem;
+}
+
+.errorBanner {
+  background: rgba(220, 38, 38, 0.16);
+  border: 1px solid rgba(248, 113, 113, 0.28);
+  color: #fecaca;
+}
+
+.noticeBanner {
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(74, 222, 128, 0.22);
+  color: #d1fae5;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.94rem;
+}
+
+.field span {
+  color: #cbd5e1;
+}
+
+.input {
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 18px;
+  padding: 0.95rem 1rem;
+  background: rgba(8, 15, 28, 0.76);
+  color: #f8fafc;
+  font: inherit;
+}
+
+.input:focus {
+  outline: 2px solid rgba(250, 204, 21, 0.35);
+  border-color: rgba(250, 204, 21, 0.65);
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.primaryButton,
+.secondaryButton {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.95rem 1.3rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    transform 160ms ease,
+    background 160ms ease,
+    opacity 160ms ease;
+}
+
+.primaryButton {
+  background: linear-gradient(135deg, #f59e0b 0%, #fb7185 100%);
+  color: #0f172a;
+}
+
+.secondaryButton {
+  background: rgba(30, 41, 59, 0.92);
+  color: #e2e8f0;
+  border: 1px solid rgba(148, 163, 184, 0.24);
+}
+
+.primaryButton:hover,
+.secondaryButton:hover {
+  transform: translateY(-1px);
+}
+
+.primaryButton:disabled,
+.secondaryButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+  transform: none;
+}
+
+.sessionCard {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  border-radius: 22px;
+  padding: 1rem;
+  background: rgba(8, 15, 28, 0.72);
+  border: 1px solid rgba(74, 222, 128, 0.16);
+}
+
+.highlightList {
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 1.2rem;
+}
+
+.highlightItem {
+  border-radius: 20px;
+  padding: 1rem;
+  background: rgba(8, 15, 28, 0.74);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.highlightItem h3,
+.checklist h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1rem;
+}
+
+.highlightItem p {
+  margin: 0;
+}
+
+.checklist {
+  margin-top: 1.25rem;
+}
+
+.checklist ul {
+  margin: 0.75rem 0 0;
+  padding-left: 1.2rem;
+}
+
+.checklist li + li {
+  margin-top: 0.65rem;
+}
+
+.workspaceShell {
+  margin-top: 1.25rem;
+}
+
+.workspaceHeader {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: end;
+}
+
+.workspaceCopy {
+  max-width: 26rem;
+  margin: 0;
+}
+
+.workspaceFrame {
+  margin-top: 1.2rem;
+  border-radius: 24px;
+  padding: 1rem;
+  background: rgba(8, 15, 28, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.legacyMount {
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.loadingState,
+.lockedState {
+  display: grid;
+  place-items: center;
+  min-height: 220px;
+  text-align: center;
+  gap: 0.85rem;
+}
+
+.loadingPulse {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 999px;
+  border: 3px solid rgba(251, 191, 36, 0.2);
+  border-top-color: #fbbf24;
+  animation: admin-spin 0.95s linear infinite;
+}
+
+.lockedState strong {
+  font-size: 1.1rem;
+}
+
+@keyframes admin-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 960px) {
+  .hero,
+  .authLayout,
+  .overviewGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .workspaceHeader {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 640px) {
+  .shell {
+    width: min(100% - 1rem, 100%);
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+  }
+
+  .heroMain,
+  .heroAside,
+  .authCard,
+  .infoCard,
+  .workspaceShell,
+  .metricCard {
+    border-radius: 22px;
+    padding: 1.2rem;
+  }
+
+  .title {
+    font-size: 2.2rem;
+  }
+
+  .buttonRow {
+    flex-direction: column;
+  }
+
+  .primaryButton,
+  .secondaryButton {
+    width: 100%;
+  }
+}

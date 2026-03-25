@@ -1,0 +1,393 @@
+.hero {
+  position: relative;
+  min-height: 175svh;
+  padding-top: 7.4rem;
+}
+
+.heroTrack {
+  min-height: 175svh;
+}
+
+.heroSticky {
+  position: sticky;
+  top: 0;
+  min-height: 100svh;
+  display: flex;
+  align-items: stretch;
+  padding: 0 0 2rem;
+}
+
+.heroGlow {
+  position: absolute;
+  inset: 7rem auto auto 12%;
+  width: min(44rem, 58vw);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(210, 255, 0, 0.16), transparent 66%);
+  filter: blur(36px);
+  pointer-events: none;
+}
+
+.container {
+  position: relative;
+  display: grid;
+  align-content: space-between;
+  min-height: calc(100svh - 9.4rem);
+  padding-bottom: 1.4rem;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.copyColumn {
+  display: grid;
+  gap: 1.35rem;
+  align-self: center;
+}
+
+.eyebrowRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+.eyebrowNote {
+  color: var(--color-mist-soft);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.titleWrap {
+  display: grid;
+  margin-top: 0.35rem;
+}
+
+.nameTop,
+.nameBottom {
+  font-size: clamp(4rem, 11vw, 8.5rem);
+  line-height: 0.9;
+  letter-spacing: -0.08em;
+}
+
+.nameBottom {
+  margin-left: clamp(1.8rem, 4vw, 4.5rem);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.signalPanel {
+  width: min(28rem, 100%);
+  padding: 1rem 1.15rem;
+  border-radius: 1.2rem;
+}
+
+.signalTop {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.6rem;
+  color: var(--color-lime);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.signalPanel p {
+  margin: 0;
+  font-size: 1.02rem;
+  color: var(--color-cream);
+}
+
+.bio {
+  max-width: 40rem;
+  margin: 0;
+  color: var(--color-mist);
+  font-size: clamp(0.98rem, 1.6vw, 1.08rem);
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.metricsRow {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.85rem;
+  margin-top: 0.75rem;
+}
+
+.visualColumn {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.visualStack {
+  position: relative;
+  width: min(43rem, 100%);
+  min-height: clamp(34rem, 76vh, 46rem);
+}
+
+.heroCard,
+.floatingCard,
+.mediaCard {
+  overflow: hidden;
+}
+
+.heroPortrait {
+  position: absolute;
+  inset: 0 7.8rem 6.5rem 0;
+  border-radius: 2rem;
+}
+
+.heroCardHeader,
+.heroCardFooter,
+.mediaCardCopy {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.heroCardHeader {
+  inset: 1rem 1rem auto;
+  color: rgba(242, 239, 231, 0.88);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.heroPortrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  filter: saturate(0.9) contrast(1.02);
+}
+
+.heroCardFooter {
+  inset: auto 1rem 1rem;
+  display: grid;
+  justify-content: start;
+  gap: 0.3rem;
+  max-width: 18rem;
+}
+
+.heroCardFooter strong {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.heroCardFooter p {
+  margin: 0;
+  color: rgba(242, 239, 231, 0.76);
+}
+
+.primaryFloat {
+  position: absolute;
+  top: 2rem;
+  right: 0;
+  width: min(17rem, 44%);
+  padding: 1.25rem;
+  border-radius: 1.4rem;
+}
+
+.floatLabel {
+  display: block;
+  color: var(--color-lime);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.primaryFloat strong {
+  display: block;
+  margin-top: 0.7rem;
+  font-size: 1.15rem;
+  line-height: 1.28;
+  font-weight: 500;
+}
+
+.tallMedia {
+  position: absolute;
+  right: 1rem;
+  bottom: 8.7rem;
+  width: min(14rem, 35%);
+  height: min(17rem, 42%);
+  border-radius: 1.35rem;
+}
+
+.wideMedia {
+  position: absolute;
+  left: 5rem;
+  right: 0;
+  bottom: 0;
+  height: 10rem;
+  border-radius: 1.4rem;
+}
+
+.mediaCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mediaCardCopy {
+  inset: auto 0 0;
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.9rem 1rem;
+  background: linear-gradient(180deg, rgba(10, 13, 11, 0), rgba(10, 13, 11, 0.84));
+}
+
+.mediaCardCopy span {
+  color: rgba(242, 239, 231, 0.7);
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.mediaCardCopy strong {
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.heroFooter {
+  display: grid;
+  gap: 1rem;
+  padding-top: 2rem;
+}
+
+.heroFooterLine {
+  height: 1px;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.04), rgba(210, 255, 0, 0.42), rgba(255, 255, 255, 0.04));
+}
+
+.heroFooterText {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--color-mist-soft);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 1120px) {
+  .hero {
+    min-height: auto;
+  }
+
+  .heroTrack {
+    min-height: auto;
+  }
+
+  .heroSticky {
+    position: relative;
+    min-height: auto;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    padding-top: 1rem;
+  }
+
+  .metricsRow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .visualColumn {
+    justify-content: stretch;
+  }
+
+  .visualStack {
+    width: 100%;
+    min-height: 36rem;
+  }
+
+  .heroPortrait {
+    inset: 0 0 8rem;
+  }
+
+  .primaryFloat {
+    width: min(18rem, 52%);
+  }
+
+  .tallMedia {
+    right: 0;
+  }
+
+  .wideMedia {
+    left: 2rem;
+  }
+
+  .heroFooterText {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    padding-top: 6.4rem;
+  }
+
+  .container {
+    min-height: auto;
+  }
+
+  .nameTop,
+  .nameBottom {
+    font-size: clamp(3.2rem, 16vw, 5rem);
+  }
+
+  .metricsRow {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .visualStack {
+    min-height: 33rem;
+  }
+
+  .heroPortrait {
+    inset: 0 0 11.5rem;
+  }
+
+  .primaryFloat {
+    top: auto;
+    bottom: 8rem;
+    width: calc(100% - 2rem);
+    right: 1rem;
+  }
+
+  .tallMedia {
+    display: none;
+  }
+
+  .wideMedia {
+    left: 0;
+    right: 0;
+    height: 8.8rem;
+  }
+}
